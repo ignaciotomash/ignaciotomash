@@ -20,7 +20,7 @@ Desarrollo **agentes de Inteligencia Artificial**, servidores **MCP** (*Model Co
 | [**F1-Telemetry**](https://github.com/ignaciotomash/F1-Telemetry) | Kit modular para ingesta, análisis cinemático (frenadas ≥ 4G, pit stops) y comparación de vueltas de F1 mediante CLIs reproducibles. | Python 3.13 · Polars · NumPy · FastF1 · `uv` | Activo |
 | [**worldcup2026_prediction_model**](https://github.com/ignaciotomash/worldcup2026_prediction_model) | Clasificador multiclase balanceado (*Random Forest*), simulación Monte Carlo (Poisson) y asignación de cruces FIFA vía CSP (*backtracking* + MRV). | Python · scikit-learn · Pandas · NumPy | Activo |
 | [**sistema-sala-medica**](https://github.com/pss2026-comision3/sistema-sala-medica) ([Demo](https://sistema-sala-medica.vercel.app)) | Sistema web colaborativo para gestión integral de una sala médica (turnos, agendas, pacientes, vacunación, cobros y obras sociales). | TypeScript · Supabase · Vercel | Producción *(Equipo)* |
-| [**OverStreet-tienda**](https://github.com/ignaciotomash/OverStreet-tienda) ([Demo](https://overstreet-tienda.vercel.app)) | Aplicación web e-commerce full-stack a medida con panel de administración autenticado y subida de medios. | Next.js · TypeScript · Prisma · PostgreSQL | Producción |
+| [**OverStreet-tienda**](https://github.com/ignaciotomash/OverStreet-tienda) | Aplicación web e-commerce full-stack a medida con panel de administración autenticado y subida de medios. | Next.js · TypeScript · Prisma · PostgreSQL | Completado |
 
 ---
 
@@ -59,7 +59,7 @@ I build **AI agents**, **MCP (Model Context Protocol) servers**, and execution h
 - [**F1-Telemetry**](https://github.com/ignaciotomash/F1-Telemetry) — Modular Python 3.13+, Polars, NumPy, and FastF1 toolkit for telemetry ingestion, kinematics analysis, and lap comparison (`uv` + `pytest`).
 - [**worldcup2026_prediction_model**](https://github.com/ignaciotomash/worldcup2026_prediction_model) — Balanced Random Forest multiclass classifier, Monte Carlo Poisson score sampling, and CSP knockout bracket solver (backtracking + MRV).
 - [**sistema-sala-medica**](https://github.com/pss2026-comision3/sistema-sala-medica) ([Live](https://sistema-sala-medica.vercel.app)) — Collaborative medical clinic management platform built with TypeScript, Supabase, and Vercel.
-- [**OverStreet-tienda**](https://github.com/ignaciotomash/OverStreet-tienda) ([Live](https://overstreet-tienda.vercel.app)) — Production full-stack e-commerce application built with Next.js, TypeScript, Prisma, PostgreSQL, and Vercel.
+- [**OverStreet-tienda**](https://github.com/ignaciotomash/OverStreet-tienda) — Full-stack e-commerce application built with Next.js, TypeScript, Prisma, PostgreSQL, and Vercel.
 
 #### Background
 - **AI & Full-Stack Software Engineer (PPS)** @ Neufitech S.R.L. (*Nov 2026 – Present*)
