@@ -1,7 +1,7 @@
 # Ignacio Tomás Hermida
 
 **Data Engineer & AI Engineer** · Ingeniería en Sistemas de Información (UNS)  
-📍 Bahía Blanca, Argentina · [LinkedIn](https://www.linkedin.com/in/ignacio-tom%C3%A1s-hermida-6a82712a2) · [hermidatomy@gmail.com](mailto:hermidatomy@gmail.com)
+📍 Bahía Blanca, Argentina · [LinkedIn](https://www.linkedin.com/in/ignacio-tomas-hermida/) · [hermidatomy@gmail.com](mailto:hermidatomy@gmail.com)
 
 ---
 
@@ -49,7 +49,7 @@ Desarrollo **agentes de Inteligencia Artificial**, servidores **MCP** (*Model Co
 ### Ignacio Tomás Hermida
 
 **Data Engineer & AI Engineer** · Information Systems Engineering Student @ UNS  
-Bahía Blanca, Argentina · [LinkedIn](https://www.linkedin.com/in/ignacio-tom%C3%A1s-hermida-6a82712a2) · [hermidatomy@gmail.com](mailto:hermidatomy@gmail.com)
+Bahía Blanca, Argentina · [LinkedIn](https://www.linkedin.com/in/ignacio-tomas-hermida/) · [hermidatomy@gmail.com](mailto:hermidatomy@gmail.com)
 
 I build **AI agents**, **MCP (Model Context Protocol) servers**, and execution harnesses at **Neufitech S.R.L.** to streamline communication for patients with disabilities. Alongside that, I design **ELT/ETL data pipelines**, modular Python analytics toolkits, and production web applications, and serve as a **Teaching Assistant** at Universidad Nacional del Sur (Algorithms & OOP).
 
